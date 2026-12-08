@@ -1,2 +1,2 @@
 # MOVE
-Simon's CfP flyer for MOVE 2026
+Simon's flyer for MOVE 2026
